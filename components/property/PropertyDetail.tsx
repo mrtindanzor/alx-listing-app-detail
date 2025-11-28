@@ -14,7 +14,6 @@ const PropertyDetail: React.FC<{ property: PropertyProps }> = ({
           fill
           className="size-full object-cover rounded-lg"
         />
-        {/* Add more images */}
       </div>
 
       <h1 className="text-4xl font-bold mt-4">{property.name}</h1>
